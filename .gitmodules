@@ -1,0 +1,3 @@
+[submodule "applovin-query"]
+	path = applovin-query
+	url = https://github.com/KevinL10/applovin-query.git
